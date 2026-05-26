@@ -23,7 +23,7 @@ repository               : "ElysiaFollower/Academic"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "person1.png"
   name             : "Jianming Luo"
   pronouns         : "he/him" # example: "she/her"  
   bio              : "CS Undergrad @ ZJU (Exp. 2027)."
